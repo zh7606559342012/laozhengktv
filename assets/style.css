@@ -195,3 +195,11 @@ footer{border-top:3px solid var(--ink);margin-top:56px;padding:30px 0 40px}
   .note-card .thumb{width:100%;border-right:none;border-bottom:3px solid var(--ink)}
   .article{padding:28px 22px}
 }
+
+/* 深圳改版：实拍图与相册 */
+.venue-cover{width:100%;height:300px;object-fit:cover;display:block;border-bottom:3px solid var(--ink)}
+.hero-img{width:100%;height:100%;min-height:280px;object-fit:cover;display:block}
+.hero-art,.detail-art{padding:0;overflow:hidden}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.gallery img{width:100%;height:220px;object-fit:cover;border:3px solid var(--ink);border-radius:14px;display:block}
+.c-sz{background:#a7e8c5}
