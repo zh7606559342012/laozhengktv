@@ -68,7 +68,7 @@
       "<p>" + esc(v.desc) + "</p>" +
       '<div class="venue-params">' +
       '<div><div class="k">地址</div><div class="v">' + esc(v.address) + "</div></div>" +
-      '<div><div class="k">消费</div><div class="v">微信咨询报价</div></div></div>' +
+      '<div><div class="k">消费预算</div><div class="v">' + esc(v.priceText) + "</div></div></div>" +
       '<div class="venue-foot"><a class="btn btn-sm" href="venue.html?id=' + v.id + '">看实拍详情 →</a>' +
       '<span class="wechat">订房微信 ' + esc(v.contact) +
       ' <span class="id mono">' + esc(v.wechat) + "</span>" + copyBtn(v.wechat) + "</span></div>" +
@@ -132,7 +132,7 @@
     document.getElementById("d-eyebrow").textContent = c.name + " · " + v.type;
     document.getElementById("d-name").textContent = v.name;
     document.getElementById("d-area").textContent = v.area + " · " + v.address;
-    document.getElementById("d-price").textContent = "按日期/包厢/套餐报价，微信咨询";
+    document.getElementById("d-price").textContent = v.priceText + "，按日期/包厢/套餐浮动";
     document.getElementById("d-wechat").innerHTML =
       esc(v.contact) + ' <span class="mono">' + esc(v.wechat) + "</span> " + copyBtn(v.wechat);
     document.getElementById("d-cover").src = v.photos[0];
